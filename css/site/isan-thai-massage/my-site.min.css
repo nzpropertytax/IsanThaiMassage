@@ -1,0 +1,450 @@
+/*
+ * my-site.css
+ * Site-specific overrides edited from the Theme & CSS editor.
+ * This file is loaded last so its rules override theme and base styles.
+ * Created: 2026-11-24 03:20:41 UTC
+ */
+:root {
+    --primary-color: #2d5a27;
+    --secondary-color: #c89b3c;
+    --accent-color: #e8d5a9;
+    --background-color: #faf7f0;
+    --card-background: #fffdf8;
+    --text-dark: #2d2d2d;
+    --text-light: #6b6b6b;
+    --gold-gradient: linear-gradient( 135deg, #e6c675, #c89b3c, #a8741a );
+    --green-gradient: linear-gradient( 135deg, #406b3d, #2d5a27 );
+}
+
+body {
+    background: linear-gradient( rgba(250,247,240,0.95), rgba(250,247,240,0.95) );
+    color:var(--text-dark);
+}
+
+.dashboard-card {
+    background:#fffdf8;
+    border:2px solid #d9bc78;
+    border-radius:24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    overflow:hidden;
+}
+
+.dashboard-card-header {
+    background: linear-gradient( 90deg, #fff8ea, #f7ecd0 );
+    border-bottom:2px solid #d9bc78;
+}
+
+.dashboard-card-header h3 {
+    color:#2d5a27;
+    font-family: "Playfair Display", serif;
+    font-weight:700;
+}
+
+.slider-overlay {
+    background: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    filter: none;
+}
+
+.slider-title {
+    font-size:4rem;
+    color:white;
+    font-family: "Playfair Display", Georgia, serif;
+    text-shadow: none;
+    filter: none;
+}
+
+.slider-subtitle {
+    color:#f5e4b3;
+    font-size:1.5rem;
+    text-shadow: none;
+    filter: none;
+}
+
+.service-card .card {
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    background:#fffdf8;
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+    transition:all .3s;
+}
+
+.service-card .card:hover {
+    transform:translateY(-8px);
+}
+
+.service-card .card-title {
+    color:#2d5a27;
+    font-family: "Playfair Display", serif;
+}
+
+.badge.bg-info {
+    background: var(--gold-gradient)!important;
+    color:white;
+    font-size:1rem;
+    padding:.6rem 1.1rem;
+}
+
+.features-grid-item .fa {
+    color:#c89b3c;
+}
+
+.features-grid-item .card {
+    background:#fffdf8;
+    border:1px solid #e2d1a0;
+    border-radius:16px;
+}
+
+.features-grid-item .card-title {
+    color:#2d5a27;
+}
+
+.team-member-card {
+    border:none;
+    border-radius:24px;
+    overflow:hidden;
+    background:#fffdf8;
+    box-shadow: 0 10px 25px rgba(0,0,0,.1);
+}
+
+.team-member-name {
+    color:#2d5a27;
+    font-weight:700;
+}
+
+.team-member-role {
+    background:#c89b3c!important;
+}
+
+.contact-info-list {
+    background: linear-gradient( 135deg, #fffdf8, #f9f2df );
+    border-radius:20px;
+    padding:30px;
+}
+
+.contact-item i {
+    color:#c89b3c;
+}
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet"> h1,h2,h3,h4,h5 {
+    font-family: "Playfair Display", serif;
+}
+
+body {
+    font-family: "Cormorant Garamond", serif;
+}
+
+.features-grid-item .card {
+    border: 1px solid #d4b46a;
+    border-radius: 16px;
+}
+
+.features-grid-item .card-title {
+    color: #1f4d1c;
+}
+
+.features-grid-item .card-header i {
+    color: #1f4d1c !important;
+}
+
+.dashboard-card-header {
+    background: #f4ecda;
+    border-bottom: 1px solid #d4b46a;
+}
+
+.features-grid-item i.fa, .features-grid-item i.fas, .features-grid-item i.far {
+    color: #1f4d1c !important;
+}
+
+.service-card .btn-outline-primary, .services-group-grid .btn-outline-primary {
+    color: #1f4d1c !important;
+    border: 1px solid #c89b3c !important;
+    background: #faf6eb !important;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.service-card .btn-outline-primary:hover, .services-group-grid .btn-outline-primary:hover {
+    background: #1f4d1c !important;
+    border-color: #1f4d1c !important;
+    color: white !important;
+}
+
+.btn-primary, .btn-outline-primary {
+    color: #1f4d1c !important;
+    border-color: #1f4d1c !important;
+}
+
+.btn-primary, .btn-outline-primary:hover {
+    background-color: #1f4d1c !important;
+    border-color: #1f4d1c !important;
+    color: white !important;
+}
+
+.services-group-header h2 i {
+    background: linear-gradient(135deg, #1b6ec2, #258cfb);
+    color: white;
+}
+
+.services-group-section {
+    background: #f8f2e8 !important;
+    border: 1px solid #d4b46a !important;
+}
+
+/* Contact Us blue background */
+#contact-details .card, #contact-details .card-body {
+    background: #f8f2e8 !important;
+    border: 1px solid #d4b46a !important;
+}
+
+#contact-details .dashboard-card-content {
+    background: #f8f2e8 !important;
+}
+
+#contact-details h4, #contact-details h5, #contact-details strong, #contact-details .contact-value {
+    color: #1f4d1c !important;
+}
+
+/* Main Footer */
+/* Luxury Thai wood footer */
+footer.footer {
+    background: linear-gradient( 90deg, #4a2912 0%, #6b3f1a 12%, #8a5428 24%, #6b3f1a 36%, #7a4921 48%, #5f3416 60%, #8a5428 72%, #6b3f1a 84%, #4a2912 100% ) !important;
+    border-top: 3px solid #d4b46a !important;
+    box-shadow: inset 0 8px 15px rgba(255,255,255,.08), inset 0 -8px 15px rgba(0,0,0,.25);
+    color: #f8f2e8;
+}
+
+footer.footer, footer.footer strong, footer.footer small {
+    color: #f8f2e8 !important;
+}
+
+footer.footer a {
+    color: #f4d58d !important;
+    text-decoration: none;
+}
+
+footer.footer a:hover {
+    color: white !important;
+}
+
+footer.footer .btn-outline-secondary {
+    border: 1px solid #d4b46a !important;
+    color: #f4d58d !important;
+    background: transparent !important;
+}
+
+footer.footer .btn-outline-secondary:hover {
+    background: #d4b46a !important;
+    color: #4a2912 !important;
+}
+
+:root {
+    --thai-green:#1f4d1c;
+    --thai-gold:#d4b46a;
+    --wood-dark:#4a2912;
+    --wood-medium:#6b3f1a;
+    --wood-light:#8a5428;
+    --cream:#f8f2e8;
+}
+
+.dashboard-card-header i {
+    color: #ffffff !important;
+    background: #1f4d1c !important;
+}
+
+.dashboard-card-header i {
+    color: #fff !important;
+    background: linear-gradient( 135deg, #2c6b27, #1f4d1c ) !important;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.department-title, .department-title i, .department-title .text-primary {
+    color: #1f4d1c !important;
+}
+
+.department-title .badge, .team-department-header .badge, .bg-primary {
+    background-color: #1f4d1c !important;
+    color: white !important;
+}
+
+main {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.pb-3 {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+main {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+.services-group-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.services-group-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+@media (max-width: 992px) {
+    .services-group-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+    .services-group-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+.service-card .card {
+    min-height: 450px;
+}
+
+.services-group-header {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #d4b46a;
+}
+
+.services-group-header h2 {
+    color: #1f4d1c;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.group-description {
+    font-size: 1.1rem;
+    color: #666;
+    margin-top: 10px;
+}
+
+.services-group-section {
+    max-width: 100% !important;
+    width: 100% !important;
+}
+
+.services-dashboard {
+    width: 100% !important;
+}
+
+.services-group-section {
+    background: #f8f2e8;
+    border: 1px solid #d4b46a;
+    border-radius: 20px;
+    padding: 30px;
+    width: 100%;
+    max-width: 100%;
+}
+
+main {
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.services-dashboard, .services-group-section, .services-group-grid {
+    width: 100%;
+    max-width: 100%;
+}
+
+.page-content-header {
+    color: #1f4d1c !important;
+    font-weight: 700;
+}
+
+.page-content-subheader {
+    color: #2c6b27 !important;
+    font-weight: 600;
+}
+
+.services-group-header h2 {
+    color: #1f4d1c !important;
+}
+
+.services-group-header h2 i {
+    background: linear-gradient( 135deg, #2c6b27, #1f4d1c ) !important;
+    color: white !important;
+    border: 1px solid #d4b46a;
+    box-shadow: 0 4px 10px rgba(31,77,28,.25);
+}
+
+/* Contact Section */
+.contact-info-list .fa, .contact-info-list .fas, .contact-info-list .text-primary, .card-title .fa-address-card {
+    color: #1f4d1c !important;
+}
+
+/* Heading */
+.card-title {
+    color: #1f4d1c !important;
+}
+
+/* Contact Text */
+.contact-value {
+    color: #2c2c2c;
+}
+
+/*Banner writing css*/
+.slider-title {
+    color: #0b4f2f;
+    /* dark green similar to logo */
+    font-size: 4.5rem;
+    font-weight: 700;
+    line-height: 1.05;
+    margin: 0;
+    text-shadow: 2px 2px 10px rgba(255,255,255,0.6);
+}
+
+.slider-subtitle {
+    color: #0b4f2f;
+    /* same dark green */
+    font-size: 1.4rem;
+    font-weight: 500;
+    line-height: 1.3;
+    margin-top: 5px;
+    /* brings subtitle closer */
+    display: block;
+    text-shadow: 1px 1px 5px rgba(255,255,255,0.5);
+}
+
+.slider-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 5rem;
+    font-weight: 700;
+    color: #0B4F2F;
+    /* Dark Green */
+    letter-spacing: 1px;
+    line-height: 1;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 5px rgba(255,255,255,.4);
+}
+
+.slider-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    color: #2E6B4A;
+    font-size: 1.5rem;
+    margin-top: 0;
+    line-height: 1.2;
+}
+
+.modal-title {
+    color: #0B4F2F !important;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 700;
+}
